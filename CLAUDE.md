@@ -1,0 +1,3 @@
+# AMR logging rule (from the course's amr-rule.md)
+
+When I accept, modify or reject something, log it right away in decisions.md in the current project directory: the date and time, a short summary of what you suggested, my verdict, and my reason in my own words. If I gave no reason, ask me why in one short question. If I'm not sure how to put it, offer two or three possible reasons for me to pick from or edit, and mark that entry as chosen from your suggestions. If I still don't give one, write: no reason given. Never write a reason I didn't choose, and never save up several decisions to write at once. If you can't write files, end your reply with the log line so I can copy it.
