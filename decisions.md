@@ -37,3 +37,24 @@ Format per entry: date and time, what Claude suggested, Nicholas's verdict, and 
 - **Suggestion:** change the documentation from "the minority screen's advantage is precision" to "most of the advantage is precision," and report the downsampling numbers: equal detections at matched sizes uncorrected (10.4 vs 11), and 6.8 vs 3 after BH.
 - **Verdict:** Accept
 - **Reason:** The downsampling showed precision explains most but not all of the gap after correction, so the claim should say 'most.' *(chosen from Claude's suggestions)*
+
+### 5. How to fix the flattened GitHub upload
+- **When:** 2026-12-13 22:33 EST
+- **Suggested by:** Claude, after the browser upload to the public FA-550-Capstone repo lost the folder structure, which would stop the app finding its data.
+- **Suggestion:** Claude installs Git on Nicholas's PC and pushes one commit restoring the folders. Alternative offered: Nicholas re-uploads the folders to a new repo in the browser.
+- **Verdict:** Accept
+- **Reason** (given 2026-12-13 22:40 EST): I wanted you to fix it because I was unsure if I had it in the right formatting or not and I'm not the most familiar with github, as the interface confuses me a bit.
+
+### 6. Add scipy to requirements.txt
+- **When:** 2026-12-13 22:41 EST
+- **Suggested by:** Claude, after checking every script's imports.
+- **Suggestion:** add `scipy` to `requirements.txt`, because `scripts/per_lender.py` imports it for the p-values and paired tests and the README's rebuild steps would fail without it. The app itself doesn't use it.
+- **Verdict:** Accept
+- **Reason** (given 2026-12-13 22:45 EST): I want to add the scipy so it is re-runable for anyone following the readme for their analysis. *(Nicholas's own words, after Claude offered examples)*
+
+### 7. Reviewer's name in the public log
+- **When:** 2026-12-13 22:41 EST
+- **Suggested by:** Claude, before the final push to the public repo.
+- **Suggestion:** optionally replace Brian Moriarty's name in entry 1 with "check-in feedback." Claude noted that the name would stay in the repo's history either way.
+- **Verdict:** Reject (keep the name)
+- **Reason** (given 2026-12-13 22:45 EST): I want to give my professor proper credit for his feedback. *(Nicholas's own words, after Claude offered examples)*
