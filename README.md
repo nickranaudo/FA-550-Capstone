@@ -2,7 +2,7 @@
 
 FA 550 capstone (Interactive Tool track), Nicholas Ranaudo.
 
-**Live app:** [ADD STREAMLIT URL]
+**Live app:** https://fa-550-capstone-idddktzksdet5vlgh34o9c.streamlit.app/
 
 ## What it does
 
