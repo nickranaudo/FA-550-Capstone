@@ -1,0 +1,12 @@
+549300T3F9S1MKFKHC53 rows  4,795 match 100.0% core 3,439 | poverty  No gap of practical size: the interval (-0.9 to 0.8) rules out a gap of 2 points or more. | matches full run: True
+549300T3F9S1MKFKHC53 rows  4,795 match 100.0% core 3,439 | minority Can't tell. The interval (-1.1 to 2.5) includes zero, and this file could reliably detect only gaps of about 2.6 points or more. | matches full run: True
+E57ODZWZ7FF32TWEFA76 rows  9,851 match 99.6% core 2,678 | poverty  Gap detected: 8.1 points (95% CI 4.1 to 12.1). | matches full run: True
+E57ODZWZ7FF32TWEFA76 rows  9,851 match 99.6% core 2,678 | minority Gap detected: 3.3 points (95% CI 1.6 to 5.1). | matches full run: True
+WWB2V0FCW3A0EE3ZJN75 rows 11,391 match 99.7% core 2,479 | poverty  Can't tell. The interval (-1.4 to 4.4) includes zero, and this file could reliably detect only gaps of about 4.1 points or more. | matches full run: True
+WWB2V0FCW3A0EE3ZJN75 rows 11,391 match 99.7% core 2,479 | minority Gap detected: 4.1 points (95% CI 1.4 to 6.8). | matches full run: True
+549300RJW4T6MPVUPK44 rows  3,245 match 100.0% core 2,453 | poverty  Can't tell. The interval (-0.5 to 3.2) includes zero, and this file could reliably detect only gaps of about 2.7 points or more. | matches full run: True
+549300RJW4T6MPVUPK44 rows  3,245 match 100.0% core 2,453 | minority Can't tell. The interval (-1.5 to 4.5) includes zero, and this file could reliably detect only gaps of about 4.3 points or more. | matches full run: True
+DRMSV1Q0EKMEXLAU1P80 rows 18,513 match 99.7% core 2,411 | poverty  Gap detected: 4.5 points (95% CI 0.2 to 8.8). | matches full run: True
+DRMSV1Q0EKMEXLAU1P80 rows 18,513 match 99.7% core 2,411 | minority Gap detected: 2.9 points (95% CI 0.3 to 5.4). | matches full run: True
+Broken file (denial_reason-1 removed) rejected: True, missing ['denial_reason-1']
+ALL CHECKS PASS: True

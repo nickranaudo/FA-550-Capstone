@@ -1,0 +1,22 @@
+Core applications: 103,876; lenders: 369; with 500+ core applications: 49
+Collateral denials, within loan product and income band. BH = Benjamini-Hochberg, 5% FDR, within screen.
+
+poverty   qualifying 46 | detected uncorrected 11 | detected after BH 3 | no gap of practical size 10 | can't tell 24 | median min. detectable 4.4 pts
+minority  qualifying 46 | detected uncorrected 19 | detected after BH 17 | no gap of practical size 6 | can't tell 21 | median min. detectable 3.4 pts
+
+Lenders qualifying under either screen: 49
+Detected under either screen, uncorrected: 22 (45%)
+Detected under either screen, after BH: 18 (37%)
+FALSIFICATION 1 (fewer than 25% after BH): not falsified
+FALSIFICATION 2 (poverty flags >= minority, after BH: 3 vs 17): not falsified
+
+Paired gap size, 43 lenders qualifying under both screens (ignores group size):
+  median gap: poverty 1.50 pts, minority 1.84 pts
+  minority gap larger in 26 of 43 lenders (sign test p = 0.222)
+  mean difference (minority - poverty) 0.29 pts, Wilcoxon p = 0.412
+  median SE: poverty 1.51, minority 1.20 (minority groups are larger)
+
+Downsampling check, same 43 lenders, minority groups cut to each lender's poverty group sizes (50 draws):
+  minority detections, uncorrected: mean 10.4 (range 7-14) vs poverty 11
+  minority detections, after BH: mean 6.8 (range 4-11) vs poverty 3
+  (in 40 lenders one minority group was already smaller than the matching poverty group and was kept whole, so the minority screen never gets more data than poverty)
